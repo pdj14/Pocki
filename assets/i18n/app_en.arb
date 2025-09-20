@@ -1,0 +1,12 @@
+﻿{
+  "@@locale": "en",
+  "app_title": "Pocki",
+  "tab_chat": "Chat",
+  "tab_teach": "Teach",
+  "tab_play": "Play",
+  "tab_settings": "Settings",
+  "action_start": "Start",
+  "action_save": "Save",
+  "action_cancel": "Cancel",
+  "safety_blocked": "This may not be safe..."
+}
